@@ -1,0 +1,27 @@
+PRACTICAL 21
+========================================
+
+Course : Introduction to Web Technologies (26CSE0106)
+Student: Unnat Sehgal (2610990384)
+
+AIM
+----------------------------------------
+A responsive college event webpage contains multiple images, CSS files, and
+media resources. Test the webpage on different browsers and screen sizes,
+identify compatibility issues, and optimize its images, CSS, and media
+resources to improve loading performance.
+
+THEORY / PROCEDURE
+----------------------------------------
+Testing & Optimization Summary: 1) Tested across Chrome, Edge, and Firefox
+using DevTools Device Toolbar (375px mobile, 768px tablet, 1440px desktop). 2)
+Added loading='lazy' and explicit width/height attributes on images to prevent
+Cumulative Layout Shift (CLS). 3) Consolidated and minified CSS rules to
+reduce render-blocking HTTP requests. 4) Verified improved Lighthouse
+Performance score and reduced page load size in the Network tab.
+
+FILES IN THIS FOLDER
+----------------------------------------
+Practical_21.html - Source code
+Output_Screenshot.png - Output screenshot taken from the practical file
+Aim.txt - This file
