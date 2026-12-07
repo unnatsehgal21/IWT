@@ -1,0 +1,17 @@
+PRACTICAL 6
+========================================
+
+Course : Introduction to Web Technologies (26CSE0106)
+Student: Unnat Sehgal (2610990384)
+
+AIM
+----------------------------------------
+A college wants to collect student information through an online registration
+portal. Create an HTML5 form using text fields, password fields, radio
+buttons, checkboxes, dropdown lists, text areas, and buttons.
+
+FILES IN THIS FOLDER
+----------------------------------------
+Practical_6.html - Source code
+Output_Screenshot.png - Output screenshot taken from the practical file
+Aim.txt - This file

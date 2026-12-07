@@ -1,0 +1,17 @@
+PRACTICAL 7
+========================================
+
+Course : Introduction to Web Technologies (26CSE0106)
+Student: Unnat Sehgal (2610990384)
+
+AIM
+----------------------------------------
+Enhance the student registration form by implementing HTML5 validation using
+required, pattern, min, max, minlength, maxlength, email, and other
+appropriate attributes.
+
+FILES IN THIS FOLDER
+----------------------------------------
+Practical_7.html - Source code
+Output_Screenshot.png - Output screenshot taken from the practical file
+Aim.txt - This file
