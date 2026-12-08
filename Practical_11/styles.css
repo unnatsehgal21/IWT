@@ -1,8 +1,0 @@
-/* External CSS demonstrating element, class selectors & typography */
-h2 { font-family: Arial, sans-serif; font-size: 1.25rem; color: navy; }
-.external-card {
-  width: 90%; background-color: #f9f9f9; border: 1px solid #ccc; padding: 16px;}
-.lead-text {
-  font-size: 1.05em; font-weight: 500; line-height: 1.7;
-  text-align: justify; color: #333333;
-}
