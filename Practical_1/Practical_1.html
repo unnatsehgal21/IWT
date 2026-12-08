@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Practical 1</title>
+<style>
+body { font-family: Arial, sans-serif; max-width: 800px; margin: 24px auto; padding: 0 16px; line-height: 1.6; }
+img { max-width: 100%; height: auto; border: 1px solid #ccc; }
+</style>
+</head>
+<body>
+<h1>Experiment No. 1</h1>
+<h2>Aim</h2>
+<p>Explain Client-Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.</p>
+<h2>Theory / Procedure</h2>
+<p>1. Client–Server Architecture: Client–server architecture is a distributed computing model in which tasks and workloads are partitioned between providers of a resource or service (Servers) and service requesters (Clients).</p>
+<p>• Client: The front-end device or software application (such as a web browser) that initiates communication, sends requests for data/resources, and renders the returned results for the user.</p>
+<p>• Server: A dedicated computer or software process that listens for incoming network connections, processes client requests, interacts with databases or file systems, and returns a response.</p>
+<p>• Communication Protocol: Clients and servers communicate over a network using standardized protocols such as HTTP (Hypertext Transfer Protocol) or HTTPS (HTTP Secure).</p>
+<p>2. HTTP Request–Response Cycle: 1) The client resolves the domain name via DNS and opens a TCP/TLS connection. 2) The client sends an HTTP Request containing a Method (GET, POST, PUT, DELETE), Request URL/Path, Headers, and an optional Body. 3) The server processes the request and sends back an HTTP Response containing a Status Code (e.g., 200 OK, 404 Not Found), Response Headers, and the requested payload (HTML, CSS, JSON, images).</p>
+<p>3. Steps to Observe HTTP Traffic in Browser Developer Tools: 1) Open Google Chrome or Edge and press F12 (or Ctrl+Shift+I) to open Developer Tools. 2) Click on the &#x27;Network&#x27; tab and ensure recording is active. 3) Load a webpage (e.g., http://127.0.0.1:5500/index.html or https://example.com) and press Ctrl+R to reload. 4) Select the primary HTML document request in the Name column and inspect the &#x27;Headers&#x27; (General, Request Headers, Response Headers), &#x27;Payload&#x27;, and &#x27;Response&#x27; sub-tabs.</p>
+<h2>Output Screenshot</h2>
+<img src="Output_Screenshot.png" alt="Output screenshot for Practical 1">
+</body>
+</html>

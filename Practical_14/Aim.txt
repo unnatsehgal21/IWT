@@ -1,0 +1,16 @@
+PRACTICAL 14
+========================================
+
+Course : Introduction to Web Technologies (26CSE0106)
+Student: Unnat Sehgal (2610990385)
+
+AIM
+----------------------------------------
+Develop a responsive food menu or product catalogue using CSS Flexbox for
+alignment, spacing, direction, wrapping, and sizing.
+
+FILES IN THIS FOLDER
+----------------------------------------
+Practical_14.html - Source code
+Output_Screenshot.png - Output screenshot taken from the practical file
+Aim.txt - This file

@@ -1,0 +1,16 @@
+PRACTICAL 4
+========================================
+
+Course : Introduction to Web Technologies (26CSE0106)
+Student: Unnat Sehgal (2610990385)
+
+AIM
+----------------------------------------
+Develop a course information webpage using ordered and unordered lists, nested
+lists, tables, hyperlinks, and navigation links.
+
+FILES IN THIS FOLDER
+----------------------------------------
+Practical_4.html - Source code
+Output_Screenshot.png - Output screenshot taken from the practical file
+Aim.txt - This file
